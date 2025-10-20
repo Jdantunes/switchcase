@@ -1,0 +1,7 @@
+U:\caio PA\switchcase\switchcase 1\bin\Debug\switchcase 1.exe.config
+U:\caio PA\switchcase\switchcase 1\bin\Debug\switchcase 1.exe
+U:\caio PA\switchcase\switchcase 1\bin\Debug\switchcase 1.pdb
+U:\caio PA\switchcase\switchcase 1\obj\Debug\switchcase 1.csproj.AssemblyReference.cache
+U:\caio PA\switchcase\switchcase 1\obj\Debug\switchcase 1.csproj.CoreCompileInputs.cache
+U:\caio PA\switchcase\switchcase 1\obj\Debug\switchcase 1.exe
+U:\caio PA\switchcase\switchcase 1\obj\Debug\switchcase 1.pdb
